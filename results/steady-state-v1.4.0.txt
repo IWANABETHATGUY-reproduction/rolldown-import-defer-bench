@@ -1,0 +1,12 @@
+rolldown {"runEager":0.42,"runStatic":3.53,"runEagerEscaped":6.26,"runEscaped":22.33}
+rolldown-pife {"runEager":0.46,"runStatic":3.54,"runEagerEscaped":6.53,"runEscaped":22.42}
+webpack {"runEager":0.42,"runStatic":10.39,"runEagerEscaped":1.5,"runEscaped":23.8}
+rspack {"runEager":0.44,"runStatic":9.56,"runEagerEscaped":1.5,"runEscaped":14.22}
+rolldown {"runEager":0.42,"runStatic":3.55,"runEagerEscaped":6.53,"runEscaped":22.6}
+rolldown-pife {"runEager":0.43,"runStatic":3.57,"runEagerEscaped":6.25,"runEscaped":22.44}
+webpack {"runEager":0.43,"runStatic":9.65,"runEagerEscaped":1.5,"runEscaped":23.57}
+rspack {"runEager":0.45,"runStatic":10.07,"runEagerEscaped":1.54,"runEscaped":14.34}
+rolldown {"runEager":0.46,"runStatic":3.53,"runEagerEscaped":6.42,"runEscaped":21.98}
+rolldown-pife {"runEager":0.41,"runStatic":3.51,"runEagerEscaped":6.43,"runEscaped":21.99}
+webpack {"runEager":0.42,"runStatic":9.71,"runEagerEscaped":1.48,"runEscaped":23.22}
+rspack {"runEager":0.4,"runStatic":9.71,"runEagerEscaped":1.5,"runEscaped":14}
